@@ -4,9 +4,11 @@
 
 ![seiko2](img/seiko1.jpg)
 
-This repository holds the electronics production files and the firmware for movie-adapted Citizen(tm) or Seiko(tm) stopwatches (or replicas thereof), as used by Doc Emmett Brown in the very first scene introducing time travel.
+This repository holds the electronics production files and the firmware for replicas of Citizen(tm) or Seiko(tm) stopwatches as used by Doc Emmett Brown in the very first scene introducing time travel.
 
 At some point, complete replicas might become available [here](https://movieprops.blog/shop/). You can, however, make your own electronics using the files in the Electronics folder, and use those to build your own replica. Both the hardware and the software are production-ready.
+
+Please note that the electronics were designed for replicas with enough room for a 3V battery, not for putting them into originals. While the electronics fit well into an original Seiko watch (with the battery mounted externally, see below), they might not fit into an original Citizen.
 
 ## Instructions
 
@@ -90,7 +92,7 @@ Note: The modified Seiko shown on the pictures requires ```#define LEFT_DGT_COVE
 
 ## Mod of Original
 
-The modification of a Seiko is more or less trivial. The microswitches used are Saia-Burgess F4T7Y1-UL.
+The modification of an original Seiko is more or less trivial. The microswitches used are Saia-Burgess F4T7Y1-UL.
 
 ![seiko3](img/seiko3.jpg)
 
